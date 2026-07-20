@@ -1,0 +1,6 @@
+{
+  "name": "Chef Mind",
+  "description": "An advanced AI Recipe Generation Platform and cooking companion that synthesizes personalized recipes, designs meal plans, and answers cooking questions in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
