@@ -1,6 +1,6 @@
 # Chef Mind 🍳 — ★ Smart Kitchen Suite ★
 
-https://dishgen-chef.ai.studio
+ APP URL :- https://dishgen-chef.ai.studio
 
 Chef Mind is a modern, responsive, full-stack smart kitchen assistant powered by the Gemini API. Designed with a gorgeous dark metallic theme, it helps home cooks design personalized recipes, plan nutrition-targeted meals, audit recipe macros, manage groceries, and cook hands-free with an advanced interactive voice assistant supporting English and regional Indian languages (Hindi, Tamil, Telugu, and Kannada).
 
